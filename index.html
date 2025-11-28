@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sera Portfolio & Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <h1 class="logo">Sera — Portfolio & Blog</h1>
+        <nav>
+            <button class="nav-btn" onclick="showPage('home')">Home</button>
+            <button class="nav-btn" onclick="showPage('about')">About</button>
+            <button class="nav-btn" onclick="showPage('portfolio')">Portfolio</button>
+            <button class="nav-btn" onclick="showPage('blog')">Blog</button>
+            <button class="nav-btn" onclick="showPage('gallery')">Gallery</button>
+            <button class="nav-btn" onclick="showPage('contact')">Contact</button>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HOME -->
+        <section id="home" class="page active">
+            <div class="home-container">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80"
+                     class="profile-img">
+
+                <div>
+                    <h2>Hi, I'm Sera 👋</h2>
+                    <p>
+                        Student • Learner • Creator.
+                        Aku suka bikin rangkuman pelajaran, menulis drama, dan bikin project sekolah.
+                    </p>
+
+                    <div class="btn-row">
+                        <button onclick="showPage('portfolio')" class="btn-primary">My Projects</button>
+                        <button onclick="showPage('blog')" class="btn-outline">Read Blog</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cards-row">
+                <div class="stat-card"><p class="label">Grade</p><h3>11</h3></div>
+                <div class="stat-card"><p class="label">Majors</p><h3>Geo & Physics</h3></div>
+                <div class="stat-card"><p class="label">Projects</p><h3>2</h3></div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="page">
+            <h2>About Me</h2>
+            <p>
+                Aku Sera, siswa kelas 11 yang suka rangkuman, penelitian kecil,
+                dan membuat karya kreatif seperti drama.
+            </p>
+
+            <div class="grid-2">
+                <div>
+                    <h3>Skills</h3>
+                    <ul>
+                        <li>Writing & storytelling</li>
+                        <li>Basic HTML & CSS</li>
+                        <li>Note-taking</li>
+                        <li>Documentation</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Goals</h3>
+                    <ul>
+                        <li>Dapat beasiswa</li>
+                        <li>Upload project online</li>
+                        <li>Improve coding skills</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section id="portfolio" class="page">
+            <h2>Portfolio</h2>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Galin Reboisasi & Lukisan Mozaik</h3>
+                    <p>Proyek P5: membuat pot tanaman & mozaik dari sampah.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Naskah Drama: Si Petung</h3>
+                    <p>Naskah drama bertema kritik sosial dengan plot twist.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG -->
+        <section id="blog" class="page">
+            <h2>Blog — Catatan Belajar</h2>
+
+            <div class="grid-2">
+                <div class="card">
+                    <p class="small">2025-11-28 • Geografi</p>
+                    <h3>Ringkasan Poros Maritim</h3>
+                    <p>Versi singkat konsep poros maritim Indonesia.</p>
+                </div>
+
+                <div class="card">
+                    <p class="small">2025-11-20 • Tips Belajar</p>
+                    <h3>Tips Persiapan STIS & SKD</h3>
+                    <p>Strategi belajar untuk anak boarding.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery" class="page">
+            <h2>Gallery</h2>
+
+            <div class="grid-4">
+                <img src="https://picsum.photos/seed/sera1/300/200">
+                <img src="https://picsum.photos/seed/sera2/300/200">
+                <img src="https://picsum.photos/seed/sera3/300/200">
+                <img src="https://picsum.photos/seed/sera4/300/200">
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="page">
+            <h2>Contact</h2>
+            <p>Email: <a href="#">sera@example.com</a></p>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your name">
+                <input type="email" placeholder="Your email">
+                <textarea placeholder="Message"></textarea>
+                <button class="btn-primary">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
